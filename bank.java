@@ -7,7 +7,7 @@ public class MIDTERMS {
         int ch;
 
         do {
-            System.out.println("\n1.PROFILE");
+            System.out.println("1.PROFILE");
             System.out.println("2.GRADE");
             System.out.println("3.BANK");
             System.out.println("4.STUDENTS");
