@@ -58,7 +58,7 @@ public class MIDTERMS {
                             case 2:
                                 System.out.print("Enter withdraw: ");
                                 double withdrawAmount = sc.nextDouble();
-                                if (withdrawAmount > 0 && withdrawAmount <= balance) {
+                                if (withdrawAmount > 0 & withdrawAmount <= balance) {
                                     balance -= withdrawAmount;
                                     System.out.println("Balance: " + balance);
                                 } else {
